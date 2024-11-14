@@ -1,0 +1,1 @@
+部署需要mirai-console
