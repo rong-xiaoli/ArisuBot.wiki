@@ -1,3 +1,3 @@
-这里是Elysia的Wiki
+这里是ArisuBot的Wiki
 
 常见的问题基本都有解答

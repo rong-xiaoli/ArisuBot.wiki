@@ -1,10 +1,10 @@
-Elysia是一个mirai-console插件。目前仅凭mirai-console自身是几乎无法登录QQ的，解决方法目前有两个：
+ArisuBot是一个mirai-console插件。目前仅凭mirai-console自身是几乎无法登录QQ的，解决方法目前有两个：
 
 1. 使用Overflow等中间件转接至OneBot，随后使用OneBot插件、无头客户端等登录QQ；
 
 2. 使用签名服务（插件）连接至QQ；
 
-本文档默认读者能够使用mirai-console。
+本文档默认读者能够使用mirai-console，并且会读应用文档。
 
 # 使用Overflow转接至LLOneBot登录
 
@@ -24,7 +24,7 @@ Elysia是一个mirai-console插件。目前仅凭mirai-console自身是几乎无
 
 1. 准备Overflow：[Overflow —— 猫猫式 mirai 实现于 Onebot 11](https://mirai.mrxiaom.top/#get-started)
 
-2. 安装本应用：[Releases · rong-xiaoli/Elysia](https://github.com/rong-xiaoli/Elysia/releases/latest)
+2. 安装本应用：[Releases · rong-xiaoli/ArisuBot](https://github.com/rong-xiaoli/ArisuBot/releases/latest)
 
 3. 准备LLOneBot：[快速开始 | LLOneBot](https://llob.napneko.com/zh-CN/guide/getting-started)
 
@@ -52,4 +52,4 @@ Elysia是一个mirai-console插件。目前仅凭mirai-console自身是几乎无
 
 2. 准备QSign：[QSign 9.0.55-9.0.95(公益 API发布) | MiraiForum](https://mirai.mamoe.net/topic/2673/qsign-9-0-55-9-0-95-%E5%85%AC%E7%9B%8A-api%E5%8F%91%E5%B8%83?page=1)
 
-3. 安装本应用：[Releases · rong-xiaoli/Elysia](https://github.com/rong-xiaoli/Elysia/releases/latest)
+3. 安装本应用：[Releases · rong-xiaoli/ArisuBot](https://github.com/rong-xiaoli/ArisuBot/releases/latest)
