@@ -1,3 +1,16 @@
+- [命令解释及样例](#命令解释及样例)
+- [命令](#命令)
+  - [AutoAccept](#autoaccept)
+  - [Broadcast](#broadcast)
+  - [DailyFortune](#dailyfortune)
+  - [DailySign](#dailysign)
+  - [EmergencyStop](#emergencystop)
+  - [Management](#management)
+  - [PicturePlugin](#pictureplugin)
+
+
+# 命令解释及样例
+
 ArisuBot使用了mirai自带的命令系统进行命令的解析响应。注册的命令会在`/help`中显示。mirai的命令系统有三种命令：`RawCommand`，`CompositeCommand`，`SimpleCommand`。
 
 每个根命令可以有多个别名，每个子命令也可以有多个别名。一般而言，如果根命令有子命令，那么其根命令就会是不可用的。
@@ -15,6 +28,8 @@ ArisuBot使用了mirai自带的命令系统进行命令的解析响应。注册�
 > `/fortune`与`fortune`是同义的。
 
 对于ArisuBot，每个插件的命令如下所列：
+
+# 命令
 
 ## AutoAccept
 
