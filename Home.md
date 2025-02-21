@@ -4,6 +4,6 @@
 
 从零开始的推荐阅读顺序：
 
-[Installation 安装](Installation-安装.md)
+[Installation 安装](Installation-安装)
 
-[Commands 命令](Commands-命令.md)
+[Commands 命令](Commands-命令)
